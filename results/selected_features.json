@@ -1,0 +1,25 @@
+{
+  "kept": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "n_genres",
+    "n_artists",
+    "vibe_score",
+    "explicit",
+    "mode",
+    "key",
+    "time_signature",
+    "genre_family"
+  ],
+  "removed": {
+    "energy_acoustic_diff": "|r| = 0.95 with acousticness; lower mutual information"
+  }
+}
