@@ -1,0 +1,14 @@
+# data and models are not committed
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+
+# local files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.claude/
+reference/
+PROJECT_CONTEXT.md
